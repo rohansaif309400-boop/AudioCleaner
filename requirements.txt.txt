@@ -1,0 +1,5 @@
+streamlit
+noisereduce
+librosa
+soundfile
+pydub
